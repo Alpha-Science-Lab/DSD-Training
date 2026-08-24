@@ -164,7 +164,12 @@ Notes:
 - `-j 4` = compile with 4 threads (speed).
 - `--trace` enables VCD dumping support.
 - Re-run step 2 after EVERY RTL/TB edit. Step 3 rerun only re-runs same binary.
-- `obj_dir/` is generated trash — safe to delete anytime; never git-commit it.
+- `obj_dir/` is generated trash - safe to delete anytime; never git-commit it.
+
+Shortcut while learning: **EDA Playground** (edaplayground.com) runs
+Verilator/Icarus in your browser - zero setup for quick syntax experiments.
+Official idiomatic examples also ship with Verilator in your container:
+`/usr/share/verilator/examples`.
 
 ---
 
@@ -194,3 +199,6 @@ Answers:
 ---
 
 Next: [Lesson 03 — Reading waveforms in GTKWave](03_gtkwave_guide.md)
+
+Book pairing: DDCA Section 4.7 covers testbenches; Section 4.5.4 is the
+definitive blocking vs non-blocking explanation.

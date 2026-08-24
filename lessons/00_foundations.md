@@ -155,3 +155,10 @@ Rule zero: **never go to hardware before simulation passes.**
 ---
 
 Next: [Lesson 01 — Verilog syntax from absolute zero](01_verilog_from_zero.md)
+
+Book pairing: DDCA Chapter 1 covers this material with full depth - read
+sections 1.5 (logic gates) and skim 1.7 (CMOS transistors) when ready.
+
+If any concept here doesn't land: **All About Circuits Vol IV (Digital)** and
+**Ben Eater's breadboard videos** explain gates even more slowly, with physical
+hardware you can watch switch (see Lesson 04).

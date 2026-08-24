@@ -199,6 +199,12 @@ Memorize this table:
 | `always_ff` | `<=` | simultaneous flip-flop update |
 | `initial` (TB) | `=` | software-like test code |
 
+For the complete engineering reasoning (race conditions, scheduling regions),
+read Clifford Cummings' paper *"Nonblocking Assignments in Verilog Synthesis,
+Coding Styles That Kill!"* when you reach Exercise 04 - it ends all confusion
+permanently. Quick syntax lookups: TutorialsPoint Verilog, VerificationGuide
+(see Lesson 04).
+
 ---
 
 ## 9. Parameters, localparams, enums (writing code humans can read)
@@ -271,3 +277,7 @@ Answers:
 ---
 
 Next: [Lesson 02 — Testbenches and simulation](02_testbench_and_simulation.md)
+
+Book pairing: DDCA Chapter 4 is the language reference for everything here.
+Note it uses older style (`reg`/`wire`, `always @(*)`) - we use modern
+SystemVerilog (`logic`, `always_comb`, `always_ff`). Same rules, newer spelling.

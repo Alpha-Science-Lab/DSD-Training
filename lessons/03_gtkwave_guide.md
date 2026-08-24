@@ -124,3 +124,6 @@ Answers: 1) at t=2ns and... (read it yourself!) 2) AND=1 OR=1 NOT(a)=0 NAND=0 NO
 ---
 
 Next: apply all three lessons in [Exercise 01 walkthrough](../01_basic_logic/) then proceed to Exercise 02.
+
+Book pairing: DDCA Section 2.9 explains propagation delay and glitches - the
+physical phenomena you will actually SEE in these waveforms once designs grow.
