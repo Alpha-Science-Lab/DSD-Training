@@ -1,71 +1,143 @@
-# Study Resources — Curated External References
+# Lesson 04 — Study Resources
 
-Every resource below plays one of four roles. Know which you need:
+Every resource below has **one job**. Knowing which job you need is the skill;
+collecting links is not.
 
 ```text
-RESCUE   - explains it slower when Harris/Harris moves too fast
-DEPTH    - professional-grade treatment once basics click
-PRACTICE - hands-on repetition until it's muscle memory
-REALITY  - production-grade code/habits (the boss level)
+RESCUE      explains it more slowly when the book moves too fast
+DEPTH       professional-grade treatment, once the basics have landed
+PRACTICE    repetition until it is muscle memory
+REALITY     production code and habits — the boss level
+DICTIONARY  instant lookup of one keyword
 ```
 
-## Practice (do daily - highest value of anything on this page)
+**Do not open more than two of these at once.** The failure mode of a page like
+this is collecting resources instead of building circuits. Your primary sources
+are the textbook and this repo; everything here is a supplement for when one
+specific thing is not working.
 
-| Resource | Role | Stage |
+---
+
+## Practice — the single highest-value activity here
+
+| Resource | Role | When |
 |---|---|---|
-| **HDLBits** — https://hdlbits.01xz.net | PRACTICE: THE interactive Verilog problem set. Browser-based, instant grading. Do every problem in order. | Ex01 onward |
-| **EDA Playground** — https://edaplayground.com | PRACTICE: full simulators in your browser. Test any syntax idea in seconds without the toolbox. Paste sim links when asking questions. | Ex01 onward |
-| **Makerchip** — https://makerchip.com | PRACTICE: browser IDE with built-in waveforms; used by official OSFPGA primer | Ex01 onward |
+| **HDLBits** — https://hdlbits.01xz.net | PRACTICE. *The* interactive Verilog problem set: browser-based, instant grading, hundreds of problems in a deliberate order | Ex01 onward, 2–3 problems daily |
+| **EDA Playground** — https://edaplayground.com | PRACTICE. Real simulators in a browser. Test a syntax idea in 20 seconds with no local setup; shareable links when asking questions | Ex01 onward |
+| **Makerchip** — https://makerchip.com | PRACTICE. Browser IDE with built-in waveform view | Ex01 onward |
 
-## Video courses & channels
+If you do nothing else from this page, do **HDLBits daily**. Twenty minutes a day
+for a month will do more for your fluency than any video course. The problems are
+small enough that you cannot hide behind copy-paste.
 
-| Resource | Role | Stage |
+---
+
+## Rescue — when something did not land
+
+| Resource | Role | Use it for |
 |---|---|---|
-| **Ben Eater** (YouTube) | RESCUE/intuition: builds a computer from raw chips on breadboards. Watching gates physically work cements what HDL hides. | Before/alongside Ex01 |
-| **Nandland** (YouTube + nandland.com) | RESCUE: beginner-friendly Verilog/FPGA explainers; his FSM and UART videos map directly to Ex06-07 | Ex02 onward |
-| **Onur Mutlu - Digital Design & Computer Architecture, ETH Zurich** (YouTube, full course) | DEPTH: university lectures following Harris & Harris chapter by chapter | Ex04 onward |
-| **Cameron Kirk - Verilog Fundamentals** (YouTube playlist) | RESCUE: clean modern SV syntax walkthroughs; code on GitHub (MIT) | Ex01 |
-| **STFleming sv-tute** (GitHub) | DEPTH: short SV lessons using VERILATOR specifically - same toolchain as us | Ex01 |
-| **Crash Course Computer Science** (YouTube) | Intuition: light big-picture context. Watch at 1.25x when tired | Anytime |
+| **All About Circuits, Vol IV: Digital** — https://www.allaboutcircuits.com/textbook/ | RESCUE. Free textbook, slower and more example-heavy than DDCA | gates, Boolean algebra, K-maps (Lessons 00, 06) |
+| **Ben Eater** (YouTube) | RESCUE / intuition. Builds a working computer from discrete chips on breadboards | making gates, latches and clocks physically real before they are abstract |
+| **Nandland** — https://nandland.com + YouTube | RESCUE. Beginner-focused Verilog/FPGA explainers, no assumed background | FSMs (Ex06) and UART (Ex07) have videos that map directly onto our exercises |
+| **Cameron Kirk — Verilog Fundamentals** (YouTube) | RESCUE. Clean modern SystemVerilog walkthroughs, code on GitHub | Lesson 01 syntax, if the written form is not clicking |
 
-## Written courses & tutorials
+Ben Eater deserves special mention: watching a latch actually *hold a value* on a
+breadboard, with LEDs, converts Lesson 07 §1 from words into something you have
+seen happen. Worth a weekend.
 
-| Resource | Role | Stage |
+---
+
+## Depth — once the basics work
+
+| Resource | Role | When |
 |---|---|---|
-| **Cummings / Sunburst Design papers** — https://www.sunburst-design.com/papers/ | DEPTH+REALITY: free industry conference papers. Must-reads: *"Nonblocking Assignments in Verilog Synthesis, Coding Styles That Kill!"* (the final word on `=` vs `<=`) and his FSM coding-style papers. Seniors cite these by name in code review. | Ex04 onward |
-| **Project F** — https://projectf.io | DEPTH: excellent SystemVerilog + Verilator tutorials (dividers, multiplication, displays). Matches our stack exactly | Ex05 onward |
-| **ASIC World** — https://www.asic-world.com | DICTIONARY: classic reference for every language construct | Always |
-| **All About Circuits, Vol IV: Digital** — https://www.allaboutcircuits.com/textbook/ | RESCUE: free textbook that explains gates, Boolean algebra and K-maps even slower than DDCA. Use whenever a concept didn't land | Ex01-03 |
-| **TutorialsPoint Verilog** — https://www.tutorialspoint.com/verilog/index.htm | DICTIONARY: look up any keyword, see quick examples | Always |
-| **VerificationGuide** — https://verificationguide.com | DICTIONARY + interview prep: SV snippets and common questions | Ex07+ |
-| **learn_digital_verilog** (GitHub, CC BY 4.0) | PRACTICE: 10-module open course with examples/testbenches for iverilog & Verilator | Supplement all |
-| **ZipCPU blog** — https://zipcpu.com | REALITY: real-world RTL thinking, debugging discipline, formal verification | Ex07 onward |
-| **Lushay Labs Tang Nano tutorials** — https://learn.lushaylabs.com | REALITY: THE guide for our target board (Tang Nano 9K) with the open Gowin toolchain | FPGA challenges |
-| **Sipeed Tang Nano 9K wiki** | REALITY: official board docs, pinouts, constraints files | FPGA challenges |
-| **Coursera: Digital Systems - From Logic Gates to Processors (UAB)** | DEPTH alternative: university course, free to audit - a second lecture voice if Mutlu isn't clicking | Ex06+ |
-| **MIT OCW 6.004 Computation Structures** — https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/ | DEPTH: full MIT course with notes and labs; architecture companion to DDCA Ch6-7 | After Ex09 |
+| **Cummings / Sunburst Design papers** — https://www.sunburst-design.com/papers/ | DEPTH + REALITY. Free industry conference papers. **Read "Nonblocking Assignments in Verilog Synthesis, Coding Styles That Kill!" at Exercise 04**, and the FSM coding-style papers at Exercise 06 | Ex04, Ex06 |
+| **Onur Mutlu — Digital Design & Computer Architecture, ETH Zürich** (YouTube, full course) | DEPTH. University lectures that follow Harris & Harris closely | Ex04 onward, one segment weekly |
+| **Project F** — https://projectf.io | DEPTH. Excellent SystemVerilog + **Verilator** tutorials — exactly our toolchain | Ex05 onward |
+| **MIT OCW 6.004 Computation Structures** — https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/ | DEPTH. Full course with notes and labs | after Ex09 |
+| **Coursera: Digital Systems — From Logic Gates to Processors (UAB)** | DEPTH. Free to audit; a second lecturing voice if Mutlu is not working for you | Ex06+ |
 
-## Reading real production code (the actual boss level)
+The Cummings papers are the two most valuable documents on this page after the
+textbook. Engineers cite them **by name** in code review. They are short, blunt,
+and they permanently end the `=` vs `<=` question — read the nonblocking one right
+after you finish `lab03`.
+
+---
+
+## Reality — production habits
 
 | Resource | Why |
 |---|---|
-| **OpenCores.org** | Hundreds of real open-source RTL designs (UARTs, RAM controllers, CPUs). After Ex07-08, read a production UART core and compare it to yours - this is how seniors level up |
-| **awesome-verilog / awesome-fpga** (GitHub lists) | Curated indexes of tools, books, communities |
-| **Verilator's own examples** (in your container: `/usr/share/verilator/examples`) | Official idiomatic patterns for exactly our workflow |
+| **ZipCPU blog** — https://zipcpu.com | REALITY. Real-world RTL thinking, debugging discipline, formal verification. Opinionated and correct |
+| **OpenCores** — https://opencores.org | REALITY. Hundreds of real open-source cores. After Ex07, read a production UART and compare it to yours — this specific exercise is how engineers level up |
+| **Lushay Labs Tang Nano tutorials** — https://learn.lushaylabs.com | REALITY. *The* guide for our board with the open-source Gowin toolchain |
+| **Sipeed Tang Nano 9K wiki** | REALITY. Official board docs, pinouts, constraint files |
+| **Verilator's own examples** — `/usr/share/verilator/examples` in your container | REALITY. Official idiomatic patterns for our exact flow |
+| **awesome-fpga / awesome-verilog** (GitHub) | Curated indexes of tools and communities |
 
-## Big-picture / next horizon
+The OpenCores comparison after Exercise 07 is worth planning for. Reading a
+production UART core and asking "why did they do *that* differently from me?"
+teaches things no tutorial covers: parameterisation, error flags, oversampling,
+FIFO interfaces, and what production code comments look like.
 
-| Resource | When |
+---
+
+## Dictionary — look up one thing, then close the tab
+
+| Resource | For |
 |---|---|
-| **Nand2Tetris** (nand2tetris.org; Coursera audit = free) | After Ex09 - build a whole computer from NAND up |
-| **Harris & Harris, DDCA** (your textbook) | Reference always; see Lesson 05 map |
-| **ChipVerify SystemVerilog tutorials** — https://www.chipverify.com | Career track toward professional verification (UVM later) |
+| **ASIC World** — https://www.asic-world.com | classic reference for every language construct |
+| **ChipVerify** — https://www.chipverify.com | SystemVerilog and verification reference; the path toward UVM later |
+| **VerificationGuide** — https://verificationguide.com | snippets and interview questions |
+| **Verilator manual** — https://verilator.org/guide/latest/ | the authoritative answer for our tool. **The warning pages** (`verilator.org/warn/LATCH` etc.) explain each message properly — the URL is printed in every warning |
 
-## Suggested rhythm (updated)
+That last one matters: every Verilator warning prints its own documentation URL.
+Following it is faster and more reliable than searching.
 
-- Daily: 2-3 HDLBits problems (15 min)
-- Per exercise: matching Nandland video BEFORE we start; ASIC World/TutorialsPoint for new keywords
-- Stuck? All About Circuits Vol IV first, then Ben Eater, THEN ask me
-- Weekly: one Onur Mutlu lecture segment for depth
-- At Ex04: read the Cummings nonblocking paper - it permanently ends the `=` vs `<=` confusion
-- Weekend deep-dive: Ben Eater series in order
+---
+
+## Next horizons — after Exercise 09
+
+| Resource | What it gives you |
+|---|---|
+| **Nand2Tetris** — nand2tetris.org (Coursera audit is free) | build an entire computer starting from NAND. The natural sequel to this course |
+| **DDCA Chapters 6–8** (your textbook) | MIPS architecture, microarchitecture, memory systems. You will be able to read these after Ex09 |
+| **RISC-V** (riscv.org) | the modern open ISA. Building a small RISC-V core is the standard "I can really do this" project |
+| **Formal verification** (SymbiYosys, via ZipCPU) | proving properties instead of testing cases. The genuine senior skill |
+
+---
+
+## A schedule that works
+
+```text
+Daily     2-3 HDLBits problems                          (20 min)
+Per exercise
+  before  read the mapped DDCA sections (Lesson 05)     (45 min)
+  before  the matching Nandland video, if one exists    (15 min)
+  during  keep DDCA Chapter 4 open as reference
+  after   2-3 odd-numbered book exercises               (30 min)
+Weekly    one Onur Mutlu lecture segment                (60 min)
+Weekend   Ben Eater series, in order                    (as long as it stays fun)
+
+At Ex04   Cummings' nonblocking paper
+At Ex06   Cummings' FSM coding-style papers
+At Ex07   read a production UART on OpenCores
+```
+
+### When you are stuck, in order
+
+1. Re-read the relevant **lesson** section and run its **lab**.
+2. Read the mapped **DDCA** section — the book usually answers it directly.
+3. **All About Circuits** if the concept itself is not landing.
+4. **Ben Eater** if it needs to be physical to make sense.
+5. Work the **debugging playbook** ([Lesson 09](09_debugging_playbook.md)).
+6. **Ask me** — with what you expected, what happened, and what you have already
+   ruled out.
+
+Step 6 works far better with steps 1–5 done, and not because of etiquette:
+assembling that description is itself the technique that most often produces the
+answer.
+
+---
+
+**Back to:** [lessons index](README.md)
